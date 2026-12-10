@@ -1,0 +1,48 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="logo-plate" href="/" aria-label="{{site.name}} home">{{> logo}}</a>
+      <p class="footer-tag">{{site.tagline}}</p>
+      <p>Family-owned plumbers serving Maryville, Alcoa, Knoxville and all of Blount County since 2011.</p>
+      <div class="socials">
+        <a href="mailto:{{site.email}}" aria-label="Email {{site.name}}"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></a>
+        <a href="{{site.smsHref}}" aria-label="Text {{site.name}}"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></a>
+        <a href="{{site.phoneHref}}" aria-label="Call {{site.name}}"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h2 class="footer-h">Explore</h2>
+      <ul class="footer-links">
+        <li><a href="/services">Services &amp; Prices</a></li>
+        <li><a href="/services#water-heaters">Water Heaters</a></li>
+        <li><a href="/services#drains">Drains &amp; Sewer</a></li>
+        <li><a href="/#signs">Warning Signs</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-h">Shop &amp; dispatch</h2>
+      <address class="footer-address">
+        <a href="{{mapsUrl}}" target="_blank" rel="noopener">{{site.address.street}}<br>{{site.address.city}}, {{site.address.regionName}} {{site.address.postal}}</a>
+        <span class="muted">{{site.address.landmark}}</span>
+        <a class="footer-phone" href="{{site.phoneHref}}">{{site.phoneDisplay}}</a>
+        <a href="mailto:{{site.email}}">{{site.email}}</a>
+      </address>
+    </div>
+    <div>
+      <h2 class="footer-h">Office hours</h2>
+      <ul class="hours hours--compact" data-hours>
+        {{hoursList}}
+      </ul>
+      <p class="spec" style="margin-top:12px">Emergency line 24/7/365</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>&copy; {{year}} {{site.legalName}} &middot; {{site.address.city}}, {{site.address.regionName}}</p>
+    <p class="muted">Licensed TN plumbing contractor. Insured.</p>
+    <a class="to-top" href="#main"><span>Back to top</span><svg class="ico" aria-hidden="true"><use href="#i-up"/></svg></a>
+    <p class="demo-note">Demo site: Copperline Plumbing Co. is a fictional business. Names, reviews, prices, phone number and address are made up for illustration.</p>
+  </div>
+  <p class="footer-mark" aria-hidden="true" data-mark="Copperline"></p>
+</footer>

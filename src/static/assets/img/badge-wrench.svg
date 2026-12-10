@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<defs>
+<pattern id="gm" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(255,240,230,.08)" stroke-width="1"/></pattern>
+<pattern id="gM" width="200" height="200" patternUnits="userSpaceOnUse"><path d="M200 0H0V200" fill="none" stroke="rgba(255,240,230,.14)" stroke-width="1.5"/></pattern>
+<pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V14" stroke="rgba(255,240,230,.2)" stroke-width="2"/></pattern>
+<path id="ring" d="M400 400m-300 0a300 300 0 1 1 600 0a300 300 0 1 1 -600 0"/>
+</defs>
+<style>
+text{font-family:ui-monospace,"Cascadia Mono",Consolas,Menlo,"DejaVu Sans Mono",monospace;font-weight:600;letter-spacing:.14em;fill:#fbe7da}
+.b{font-weight:800;fill:#d6e6f2}
+.brand{font-family:Archivo,"Arial Black","Helvetica Neue",Arial,sans-serif;font-weight:900;letter-spacing:.02em}
+.flow{fill:none;stroke-linecap:round;stroke-dasharray:3 27;animation:f 1.8s linear infinite}
+@keyframes f{to{stroke-dashoffset:-30}}
+@media (prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+<rect width="100%" height="100%" fill="#a8471a"/><rect width="100%" height="100%" fill="url(#gm)"/><rect width="100%" height="100%" fill="url(#gM)"/>
+<circle cx="400" cy="400" r="352" fill="none" stroke="#fbf3ec" stroke-opacity=".35" stroke-width="3"/><circle cx="400" cy="400" r="248" fill="none" stroke="#fbf3ec" stroke-opacity=".35" stroke-width="3"/><text font-size="40" style="fill:#fbf3ec;letter-spacing:.3em"><textPath href="#ring" textLength="1860" lengthAdjust="spacing">EST. 2011 ✦ MARYVILLE, TENNESSEE ✦ </textPath></text><g transform="rotate(-38 400 400)" fill="none" stroke="#fbf3ec" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<rect x="180" y="384" width="330" height="34" rx="17"/>
+<rect x="500" y="356" width="70" height="92" rx="10"/>
+<path d="M570 404H640L632 436H570"/><path d="M582 404l8-10 8 10 8-10 8 10 8-10 8 10"/>
+<path d="M540 356V300H650Q676 300 676 326V354L656 362H588"/><path d="M594 362l8 10 8-10 8 10 8-10 8 10 8-10"/>
+<rect x="540" y="318" width="38" height="30" rx="4"/><path d="M550 318v30M559 318v30M568 318v30" stroke-width="5"/>
+</g>
+</svg>

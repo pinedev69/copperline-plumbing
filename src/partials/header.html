@@ -1,0 +1,27 @@
+<header class="site-header" data-header>
+  <div class="wrap header-row">
+    <a class="brand" href="/" aria-label="{{site.name}} home">{{> logo}}</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="/" data-nav="home"><span>Home</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/services" data-nav="services"><span>Services &amp; Prices</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/#signs" data-nav="signs"><span>Warning Signs</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/#reviews" data-nav="reviews"><span>Reviews</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+        <li><a href="/contact" data-nav="contact"><span>Contact</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      </ul>
+      <div class="nav-foot">
+        <a class="btn btn--accent btn--block" href="{{site.phoneHref}}"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Call {{site.phoneDisplay}}</a>
+        <p class="nav-foot-meta"><span class="status" data-open-status>Open {{hoursInline}}</span></p>
+        <p class="nav-foot-meta">24/7 emergency line · {{site.address.city}}, {{site.address.region}}</p>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn--accent btn--sm header-call" href="{{site.phoneHref}}" aria-label="Call {{site.name}} at {{site.phoneDisplay}}">
+        <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>{{site.phoneDisplay}}</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>

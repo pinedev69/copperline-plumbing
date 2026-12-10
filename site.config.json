@@ -1,0 +1,49 @@
+{
+  "name": "Copperline Plumbing Co.",
+  "shortName": "Copperline",
+  "legalName": "Copperline Plumbing Co. LLC",
+  "tagline": "Fixed right the first time.",
+  "url": "https://copperline-plumbing.calebarobinson01.workers.dev",
+  "description": "Family-owned plumbers in Maryville, TN. Drains, water heaters, leaks, sewer lines and repipes with upfront prices and a 24/7 emergency line. Call (865) 555-0142.",
+  "themeColor": "#0c1a2b",
+  "schemaType": "Plumber",
+  "schema": {
+    "priceRange": "$$",
+    "areaServed": ["Maryville", "Alcoa", "Knoxville", "Louisville", "Friendsville", "Townsend", "Walland", "Rockford", "Seymour", "Blount County"],
+    "paymentAccepted": "Cash, Check, Credit Card",
+    "foundingDate": "2011"
+  },
+  "awards": [],
+  "phone": "865-555-0142",
+  "phoneDisplay": "(865) 555-0142",
+  "phoneHref": "tel:+18655550142",
+  "smsHref": "sms:+18655550142",
+  "email": "hello@copperlineplumbing.example",
+  "address": {
+    "street": "418 Foundry Row",
+    "city": "Maryville",
+    "region": "TN",
+    "regionName": "Tennessee",
+    "postal": "37804",
+    "country": "US",
+    "landmark": "Shop & dispatch just off W. Broadway Ave."
+  },
+  "mapsQuery": "Maryville, TN 37804",
+  "timezone": "America/New_York",
+  "hours": [
+    { "day": "Sunday", "short": "Sun", "closed": true },
+    { "day": "Monday", "short": "Mon", "open": "07:00", "close": "18:00" },
+    { "day": "Tuesday", "short": "Tue", "open": "07:00", "close": "18:00" },
+    { "day": "Wednesday", "short": "Wed", "open": "07:00", "close": "18:00" },
+    { "day": "Thursday", "short": "Thu", "open": "07:00", "close": "18:00" },
+    { "day": "Friday", "short": "Fri", "open": "07:00", "close": "18:00" },
+    { "day": "Saturday", "short": "Sat", "open": "08:00", "close": "14:00" }
+  ],
+  "specialHours": [
+    { "date": "2026-12-24", "open": "07:00", "close": "12:00", "note": "Christmas Eve hours" },
+    { "date": "2026-12-25", "closed": true, "note": "Closed for Christmas · emergency line open" },
+    { "date": "2027-01-01", "closed": true, "note": "Closed New Year's Day · emergency line open" }
+  ],
+  "social": {},
+  "builtBy": ""
+}

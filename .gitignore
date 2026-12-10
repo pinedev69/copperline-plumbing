@@ -1,0 +1,7 @@
+dist/
+node_modules/
+qa-shots/
+.wrangler/
+.DS_Store
+.cloudflare/
+.claude/settings.local.json

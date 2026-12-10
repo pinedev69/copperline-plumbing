@@ -1,0 +1,14 @@
+{
+  "name": "copperline-plumbing",
+  "private": true,
+  "type": "module",
+  "description": "Demo marketing site for Copperline Plumbing Co., a fictional plumber in Maryville, TN. Built with the local-business-site skill.",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node tools/serve.mjs",
+    "illustrations": "node tools/illustrations.mjs",
+    "brand": "node tools/brand-assets.cjs",
+    "qa": "node tools/qa.mjs http://localhost:4173 qa-shots",
+    "deploy": "node build.mjs && cf deploy dist"
+  }
+}

@@ -1,0 +1,94 @@
+---
+{
+  "title": "Contact & Free Quotes | Copperline Plumbing, Maryville TN",
+  "description": "Call, text or email Copperline Plumbing in Maryville, TN for an upfront quote. 24/7 emergency line: (865) 555-0142.",
+  "nav": "contact",
+  "breadcrumb": "Contact"
+}
+---
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="page-hero-bg"><img src="/assets/img/repipe-manifold.svg" width="1600" height="1200" alt="" fetchpriority="high"></div>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Contact</span></nav>
+    <h1 id="page-title">Let's get it <span class="accent">fixed.</span></h1>
+    <p class="lede">A real dispatcher answers the phone, day or night. Tell us what's going on and we'll give you an arrival window and a price range on the spot.</p>
+    <div class="chips">
+      <span class="chip chip--dark"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg>24/7 emergency line</span>
+      <span class="chip chip--dark"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg>Same-day appointments</span>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark" aria-labelledby="reach-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Reach us</p>
+      <h2 id="reach-title">Call, text or email.</h2>
+    </div>
+    <div class="methods" data-stagger>
+      <a class="method" href="{{site.phoneHref}}"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span><span><strong>Call 24/7</strong><span>{{site.phoneDisplay}}</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="method" href="{{site.smsHref}}"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span><span><strong>Text a photo</strong><span>{{site.phoneDisplay}}</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="method" href="mailto:{{site.email}}"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></span><span><strong>Email</strong><span>{{site.email}}</span></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="quote" aria-labelledby="quote-title">
+  <div class="wrap grid-2 grid-2--top">
+    <div class="story-copy">
+      <p class="eyebrow">Request a quote</p>
+      <h2 id="quote-title" class="display-2">Tell us about the job.</h2>
+      <div class="prose">
+        <p>For planned work like a water heater swap, a new fixture or a repipe, send the details and we'll reply within one business day with a price range and the next open slots.</p>
+        <p>Photos help a lot. Text a picture of the problem, the water heater label or the spot under the sink. <strong>If water is actively leaking, don't wait on the form: shut off the main and call.</strong></p>
+      </div>
+      <dl class="facts">
+        <div><dt>Quotes</dt><dd>Written, before any work starts</dd></div>
+        <div><dt>Service area</dt><dd>Maryville, Alcoa, Knoxville &amp; Blount County</dd></div>
+        <div><dt>Emergencies</dt><dd>24/7, about an hour to your door</dd></div>
+      </dl>
+    </div>
+    <form class="form-card reveal" data-order-form data-email="{{site.email}}" data-sms="{{site.smsHref}}" novalidate>
+      <div class="form-head">
+        <p class="eyebrow">Quote request</p>
+        <h3>What can we help with?</h3>
+        <p class="form-note">This opens a pre-filled email (or text) on your device. Nothing is stored on this site.</p>
+      </div>
+      <div class="form-grid">
+        <div class="field"><label for="f-name">Name <span class="req" aria-hidden="true">*</span></label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-phone">Phone <span class="req" aria-hidden="true">*</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+        <div class="field"><label for="f-date">Preferred date</label><input id="f-date" name="date" type="date"></div>
+        <div class="field"><label for="f-item">Service <span class="req" aria-hidden="true">*</span></label><select id="f-item" name="item" required><option value="">Choose one</option><option>Drain or sewer</option><option>Water heater</option><option>Leak or burst pipe</option><option>Fixture install</option><option>Repipe or remodel</option><option>Something else</option></select></div>
+        <div class="field field--full"><label for="f-msg">Details</label><textarea id="f-msg" name="message" placeholder="Address, what's going on, age of the water heater, best time to call…"></textarea></div>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn--accent" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>Email my request</button>
+        <button class="btn btn--ghost" type="button" data-sms><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>Text it instead</button>
+      </div>
+      <p class="form-ok" role="status" hidden><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Your email app should open with everything filled in. Hit send and we'll be in touch.</p>
+      <p class="form-note">Prefer to talk? Call <a href="{{site.phoneHref}}">{{site.phoneDisplay}}</a>.</p>
+    </form>
+  </div>
+</section>
+
+<section class="section section--paper2 edge-top edge-paper2" aria-labelledby="visit-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Find us</p>
+      <h2 id="visit-title">Shop &amp; dispatch.</h2>
+    </div>
+    <div class="visit">
+      <div class="visit-card reveal">
+        <span class="logo-plate" role="img" aria-label="{{site.name}}">{{> logo}}</span>
+        <div class="visit-row"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></span><div><h3>Address</h3><p><a href="{{mapsUrl}}" target="_blank" rel="noopener">{{site.address.street}}, {{site.address.city}}, {{site.address.regionName}} {{site.address.postal}}</a></p><p class="muted" style="font-weight:500;font-size:.95rem">{{site.address.landmark}}</p></div></div>
+        <div class="visit-row"><span class="ico-wrap"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></span><div><h3>Office hours</h3><p data-open-status>Open {{hoursInline}}</p><ul class="hours" data-hours style="margin-top:10px">{{hoursList}}</ul><p class="hours-note" data-hours-note hidden></p><p class="spec" style="margin-top:10px">Emergency line answers 24/7</p></div></div>
+      </div>
+      <div class="map-frame rv-mask">
+        <iframe title="Map of the Copperline Plumbing service area around Maryville, TN" data-src="{{mapsEmbed}}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <a class="map-pin-card" href="{{directionsUrl}}" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{> cta-band}}

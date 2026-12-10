@@ -1,0 +1,19 @@
+# Demo site for a fictional business, so X-Robots-Tag keeps it out of search results.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Frame-Options: SAMEORIGIN
+  X-Robots-Tag: noindex
+
+# css/js are requested with a ?v=<content hash> query, fonts never change
+/assets/css/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/js/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# images keep stable names, so cache for a week
+/assets/img/*
+  Cache-Control: public, max-age=604800
