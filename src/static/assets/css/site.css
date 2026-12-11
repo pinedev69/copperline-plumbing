@@ -647,8 +647,7 @@ address { font-style: normal; }
   body.menu-open { overflow: hidden; }
   .site-header.menu-on { background: var(--paper); }
 
-  .hero-grid, .grid-2, .holiday, .visit > * { min-width: 0; }
-.visit { grid-template-columns: 1fr; }
+  .hero-grid, .grid-2, .holiday, .visit { grid-template-columns: 1fr; }
   .hero-media { max-width: 560px; width: 100%; justify-self: center; margin-top: 12px; }
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .bento-card--xl { grid-column: span 2; grid-row: span 1; min-height: 360px; }
@@ -766,4 +765,21 @@ address { font-style: normal; }
   .brand { width: 168px; }
   .site-header.is-solid .brand { width: 156px; }
   .hero-sheet { display: none; }
+}
+
+/* Services page: alternating service rows (no full price list for trades) */
+.chip--link { text-decoration: none; transition: background-color 0.2s, border-color 0.2s, transform 0.2s var(--ease); }
+.chip--link:hover { transform: translateY(-2px); border-color: var(--accent-2); background: color-mix(in srgb, var(--accent-2) 14%, transparent); }
+.svc-list { display: grid; gap: clamp(72px, 9vw, 128px); }
+.svc:nth-child(even) .story-media { order: 2; }
+.svc .story-media .photo--small { border-color: var(--paper); }
+.svc .story-copy { gap: 18px; }
+.svc .checks { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 22px; margin: 4px 0 6px; }
+.svc .checks li { font-weight: 600; }
+.svc .checks .ico { color: var(--accent); }
+@media (max-width: 1020px) {
+  .svc:nth-child(even) .story-media { order: 0; }
+}
+@media (max-width: 680px) {
+  .svc .checks { grid-template-columns: 1fr; }
 }
